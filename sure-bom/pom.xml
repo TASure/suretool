@@ -40,7 +40,7 @@
         <angus.mail.version>2.0.5</angus.mail.version>
         <angus.activation.version>2.0.3</angus.activation.version>
         <commons.net.version>3.13.0</commons.net.version>
-        <zxing.version>3.5.4</zxing.version>
+        <zxing.version>3.6.0</zxing.version>
     </properties>
 
     <dependencyManagement>
